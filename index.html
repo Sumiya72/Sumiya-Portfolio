@@ -7,30 +7,47 @@
 <title>Sumiya Rabnawaz | Portfolio</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;color:#18304b;background:#f5f9ff;line-height:1.7}
-header{background:#fff;padding:18px 8%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;box-shadow:0 2px 12px #dce6f2;z-index:10}
-.logo{color:#1769aa;font-size:22px;font-weight:bold}
-nav a{color:#23435f;text-decoration:none;margin-left:17px;font-size:14px}
-.hero{padding:100px 9%;background:linear-gradient(120deg,#e6f2ff,#fff);min-height:430px}
-.hero h1{font-size:45px;color:#125b9c;margin:12px 0}
-.hero h2{font-size:23px;font-weight:500}
-.hero p{max-width:600px;margin:15px 0}
-.btn{display:inline-block;background:#1769aa;color:white;padding:12px 24px;border-radius:7px;text-decoration:none;margin-top:15px}
-section{padding:65px 9%}
-h2.title{color:#1769aa;font-size:30px;margin-bottom:20px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-.card{background:white;padding:24px;border-radius:12px;box-shadow:0 3px 15px #dce6f2}
-.card h3{color:#1769aa;margin-bottom:10px}
-.skills span{display:inline-block;background:#e2f0ff;color:#145b96;padding:9px 15px;margin:7px;border-radius:6px}
-#contact{background:#e8f3ff}
-footer{text-align:center;padding:22px;background:#123f69;color:white}
-a{overflow-wrap:anywhere}
+body{font-family:Arial,sans-serif;background:#f7faff;color:#20334c;line-height:1.7}
+header{position:sticky;top:0;z-index:10;background:#fff;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;box-shadow:0 3px 20px #173b6410}
+.logo{font-size:25px;font-weight:bold;color:#1765b1}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{text-decoration:none;color:#344b65;font-size:14px}
+nav a:hover{color:#1673c7}
+.hero{padding:100px 9%;background:linear-gradient(120deg,#dceeff,#fff 65%,#e7f3ff);min-height:540px;display:flex;align-items:center}
+.hero-content{max-width:750px}
+.tag{color:#1474c5;font-weight:bold;letter-spacing:3px;font-size:13px}
+.hero h1{font-size:clamp(38px,7vw,65px);line-height:1.15;color:#104d88;margin:20px 0}
+.hero h2{font-size:clamp(19px,3vw,27px);font-weight:500}
+.hero p{margin:20px 0;color:#52667c;font-size:17px}
+.btn{display:inline-block;background:linear-gradient(120deg,#1768b3,#3598e8);color:white;padding:13px 25px;border-radius:8px;text-decoration:none;margin:10px 10px 0 0;box-shadow:0 5px 15px #1768b333}
+.btn:hover{transform:translateY(-3px)}
+.btn-outline{background:white;color:#1768b3;border:1px solid #1768b3;box-shadow:none}
+section{padding:75px 9%}
+.title{font-size:32px;color:#125a9c;margin-bottom:12px}
+.subtitle{color:#71839a;margin-bottom:30px}
+.about{background:white}
+.about-box{background:#f0f7ff;padding:30px;border-left:4px solid #2784ce;border-radius:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.card{background:white;padding:27px;border:1px solid #e4edf7;border-radius:14px;box-shadow:0 7px 25px #173b640b;transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 12px 28px #1768b320}
+.card h3{color:#1768b3;margin-bottom:12px}
+.icon{font-size:28px;margin-bottom:12px}
+.skills{background:#eaf4ff}
+.skill{background:white;padding:17px;border-radius:9px;color:#155c9c;font-weight:bold;text-align:center}
+.education{background:white}
+.projects .card{display:flex;flex-direction:column;align-items:flex-start}
+.project-link{color:#1768b3;text-decoration:none;font-weight:bold;margin-top:15px}
+.contact{background:linear-gradient(120deg,#e3f1ff,#f9fcff)}
+.contact-box{background:white;padding:30px;border-radius:14px}
+.contact a{color:#1768b3;overflow-wrap:anywhere}
+footer{background:#103e6b;color:white;text-align:center;padding:25px}
 @media(max-width:600px){
-header{flex-direction:column;gap:10px}
-nav a{margin:5px;font-size:12px}
-.hero h1{font-size:34px}
-.hero{padding:65px 7%}
-section{padding:45px 7%}
+header{flex-direction:column;gap:13px}
+nav{justify-content:center;gap:13px}
+nav a{font-size:12px}
+.hero{padding:75px 7%;min-height:500px}
+section{padding:55px 7%}
+.title{font-size:28px}
 }
 </style>
 </head>
@@ -39,6 +56,7 @@ section{padding:45px 7%}
 <header>
 <div class="logo">Sumiya.</div>
 <nav>
+<a href="#home">Home</a>
 <a href="#about">About</a>
 <a href="#education">Education</a>
 <a href="#skills">Skills</a>
@@ -47,74 +65,99 @@ section{padding:45px 7%}
 </nav>
 </header>
 
-<div class="hero">
-<p>WELCOME TO MY PORTFOLIO</p>
-<h1>Hi, I'm Sumiya Rabnawaz</h1>
+<div class="hero" id="home">
+<div class="hero-content">
+<div class="tag">WELCOME TO MY DIGITAL WORLD</div>
+<h1>Sumiya Rabnawaz</h1>
 <h2>Mathematics Student | AI Enthusiast</h2>
-<p>I am a Post ADP Mathematics student interested in technology, artificial intelligence, programming and problem solving. I enjoy learning new skills and building practical digital projects.</p>
-<a class="btn" href="#projects">Explore My Projects</a>
+<p>Exploring the intersection of Mathematics, Artificial Intelligence and Technology. I enjoy learning new skills and creating practical digital solutions.</p>
+<a class="btn" href="#projects">Explore My Work →</a>
+<a class="btn btn-outline" href="#contact">Contact Me</a>
+</div>
 </div>
 
-<section id="about">
+<section class="about" id="about">
 <h2 class="title">About Me</h2>
-<p>I am Sumiya Rabnawaz, a Mathematics student at Bahauddin Zakariya University, CASPAM. I am passionate about mathematics, technology, artificial intelligence and software development. My goal is to develop practical skills and create useful digital solutions.</p>
+<p class="subtitle">Discover my journey and interests</p>
+<div class="about-box">
+<p>I am Sumiya Rabnawaz, a Post ADP Mathematics student at Bahauddin Zakariya University, CASPAM. I am passionate about Mathematics, Artificial Intelligence, programming and problem-solving. I continuously explore new technologies and work on practical projects to improve my skills.</p>
+</div>
 </section>
 
-<section id="education">
+<section class="education" id="education">
 <h2 class="title">Education</h2>
+<p class="subtitle">My academic background</p>
+<div class="grid">
 <div class="card">
+<div class="icon">🎓</div>
 <h3>Post ADP Mathematics</h3>
 <p>Bahauddin Zakariya University (BZU)</p>
-<p>Centre for Advanced Studies in Pure and Applied Mathematics (CASPAM)</p>
+<p>CASPAM – Centre for Advanced Studies in Pure and Applied Mathematics</p>
+</div>
 </div>
 </section>
 
-<section id="skills">
+<section class="skills" id="skills">
 <h2 class="title">My Skills</h2>
-<div class="skills">
-<span>Python</span><span>HTML</span><span>CSS</span>
-<span>SQL</span><span>Artificial Intelligence</span>
-<span>Problem Solving</span><span>Mathematics</span>
-<span>GitHub</span>
+<p class="subtitle">Technologies and areas I am learning and working with</p>
+<div class="grid">
+<div class="skill">Python</div>
+<div class="skill">HTML & CSS</div>
+<div class="skill">SQL</div>
+<div class="skill">Artificial Intelligence</div>
+<div class="skill">GitHub</div>
+<div class="skill">Mathematics</div>
+<div class="skill">Problem Solving</div>
+<div class="skill">Database Management</div>
 </div>
 </section>
 
-<section id="projects">
-<h2 class="title">My Projects</h2>
-<div class="cards">
+<section class="projects" id="projects">
+<h2 class="title">Featured Projects</h2>
+<p class="subtitle">Some of my practical learning projects</p>
+<div class="grid">
 <div class="card">
+<div class="icon">📦</div>
 <h3>Inventory Management System</h3>
-<p>A web-based project designed to organize and manage inventory records.</p>
-<a href="https://sumiya72.github.io/Inventory-management-system-/" target="_blank">View Project</a>
+<p>A web-based project designed to organize inventory records and improve stock management.</p>
+<a class="project-link" href="https://sumiya72.github.io/Inventory-management-system-/" target="_blank">View Live Project →</a>
 </div>
 <div class="card">
+<div class="icon">🧮</div>
 <h3>Scientific Calculator</h3>
-<p>A calculator project for performing mathematical operations.</p>
+<p>A calculator application for mathematical operations and scientific calculations.</p>
 </div>
 <div class="card">
+<div class="icon">🌐</div>
 <h3>English Urdu Translator</h3>
-<p>A language translation application supporting English and Urdu.</p>
+<p>A language translation application designed to support English and Urdu communication.</p>
 </div>
 <div class="card">
+<div class="icon">🤖</div>
 <h3>AI Agent</h3>
-<p>An AI-based assistant project for intelligent interactions.</p>
+<p>An AI-based assistant project exploring intelligent interaction and automation.</p>
 </div>
 <div class="card">
+<div class="icon">🎙️</div>
 <h3>Voice Chat App</h3>
-<p>A voice-based application for interactive communication.</p>
+<p>A voice-based application exploring interactive communication.</p>
 </div>
 </div>
 </section>
 
-<section id="contact">
-<h2 class="title">Contact Me</h2>
-<p>Email: <a href="mailto:itzsamiya2000000p0p@gmail.com">itzsamiya2000000p0p@gmail.com</a></p>
-<p>GitHub: <a href="https://github.com/Sumiya72" target="_blank">github.com/Sumiya72</a></p>
-<p>LinkedIn: <a href="https://www.linkedin.com/in/sumiya-rabnawaz-27b5103a8/" target="_blank">My LinkedIn Profile</a></p>
+<section class="contact" id="contact">
+<h2 class="title">Let's Connect</h2>
+<p class="subtitle">Feel free to connect with me for collaboration and opportunities.</p>
+<div class="contact-box">
+<p>📧 Email: <a href="mailto:itzsamiya2000000p0p@gmail.com">itzsamiya2000000p0p@gmail.com</a></p>
+<p>💻 GitHub: <a href="https://github.com/Sumiya72" target="_blank">Visit My GitHub</a></p>
+<p>🔗 LinkedIn: <a href="https://www.linkedin.com/in/sumiya-rabnawaz-27b5103a8/" target="_blank">Connect on LinkedIn</a></p>
+</div>
 </section>
 
 <footer>
-<p>© 2026 Sumiya Rabnawaz | Personal Portfolio</p>
+<p>© 2026 Sumiya Rabnawaz. All Rights Reserved.</p>
+<p>Designed with passion for technology.</p>
 </footer>
 
 </body>
